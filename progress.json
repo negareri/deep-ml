@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:27:33.701Z",
+  "generated_at": "2026-12-10T00:51:15.852Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2313,6 +2313,32 @@
       "path": "problems/1272-tensor-puzzle-identity-matrix-from-comparisons",
       "first_solved_at": "2026-12-10T00:27:33.528Z",
       "last_pushed_at": "2026-12-10T00:27:33.528Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-11-05T19:34:34.524Z",
+      "last_pushed_at": "2026-11-05T19:34:34.524Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-11-05T19:42:00.093Z",
+      "last_pushed_at": "2026-11-05T19:42:00.093Z",
       "language": "python",
       "lines": 11
     }
