@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**183** solved · 154 problems · 7 labs · 19 math · 3 intuition
+**186** solved · 154 problems · 7 labs · 19 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -209,7 +209,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-11-05 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-08 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-11-11 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-11-05 | [solution](intuition/match-score-match-score) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-11-11 | [solution](intuition/the-shadow-the-shadow) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-11-11 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 
 ---
 
