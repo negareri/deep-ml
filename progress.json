@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:51:18.542Z",
+  "generated_at": "2026-12-10T00:51:21.319Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2380,6 +2380,32 @@
       "last_pushed_at": "2026-11-11T00:42:27.537Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-11-18T08:32:02.403Z",
+      "last_pushed_at": "2026-11-18T08:32:02.403Z",
+      "language": "python",
+      "lines": 18
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-11-18T08:41:03.633Z",
+      "last_pushed_at": "2026-11-18T08:41:03.633Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
