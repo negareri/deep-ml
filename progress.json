@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:51:23.771Z",
+  "generated_at": "2026-12-10T00:51:26.223Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2432,6 +2432,19 @@
       "last_pushed_at": "2026-11-21T15:09:36.711Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:try-the-unknown": {
+      "kind": "intuition",
+      "id": "try-the-unknown",
+      "title": "Try the unknown",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/try-the-unknown",
+      "path": "intuition/try-the-unknown-try-the-unknown",
+      "first_solved_at": "2026-11-29T20:05:31.876Z",
+      "last_pushed_at": "2026-11-29T20:05:31.876Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }

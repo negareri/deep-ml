@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**190** solved · 154 problems · 7 labs · 19 math · 10 intuition
+**191** solved · 154 problems · 7 labs · 19 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -217,6 +217,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-11-21 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-11-11 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-11-11 | [solution](intuition/line-of-best-fit-through-the-cloud) |
+| [Try the unknown](https://www.deep-ml.com/intuition/try-the-unknown) | easy | 2026-11-29 | [solution](intuition/try-the-unknown-try-the-unknown) |
 
 ---
 
