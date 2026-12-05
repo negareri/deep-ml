@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:05:44.383Z",
+  "generated_at": "2026-12-05T12:29:56.304Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2187,6 +2187,19 @@
       "last_pushed_at": "2026-12-05T12:05:49.548Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:797": {
+      "kind": "problem",
+      "id": "797",
+      "title": "Macro-Average Accuracy Across Benchmark Subtasks",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/797",
+      "path": "problems/0797-macro-average-accuracy-across-benchmark-subtasks",
+      "first_solved_at": "2026-12-05T12:30:00.884Z",
+      "last_pushed_at": "2026-12-05T12:30:00.884Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
