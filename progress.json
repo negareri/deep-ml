@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:21:45.661Z",
+  "generated_at": "2026-12-07T16:51:47.172Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2211,6 +2211,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-05T15:21:50.595Z",
       "last_pushed_at": "2026-12-05T15:21:50.595Z"
+    },
+    "problem:145": {
+      "kind": "problem",
+      "id": "145",
+      "title": "Adagrad Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/145",
+      "path": "problems/0145-adagrad-optimizer",
+      "first_solved_at": "2026-12-07T16:51:44.962Z",
+      "last_pushed_at": "2026-12-07T16:51:44.962Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
