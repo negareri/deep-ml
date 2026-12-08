@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**175** solved · 149 problems · 7 labs · 19 math · 0 intuition
+**176** solved · 149 problems · 7 labs · 19 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -197,6 +197,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-24 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-24 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-10-11 | [solution](math/0026-maximum-likelihood-and-map) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-08 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 
 ---
 
