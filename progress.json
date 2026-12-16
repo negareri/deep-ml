@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:09:12.721Z",
+  "generated_at": "2026-12-16T18:05:01.365Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2508,6 +2508,32 @@
       "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
       "first_solved_at": "2026-12-11T14:08:32.629Z",
       "last_pushed_at": "2026-12-11T14:08:32.629Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:1282": {
+      "kind": "problem",
+      "id": "1282",
+      "title": "Tensor Puzzle: Bincount by Scatter-Add",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1282",
+      "path": "problems/1282-tensor-puzzle-bincount-by-scatter-add",
+      "first_solved_at": "2026-12-16T17:58:39.500Z",
+      "last_pushed_at": "2026-12-16T17:58:39.500Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:1284": {
+      "kind": "problem",
+      "id": "1284",
+      "title": "Tensor Puzzle: Flatten a Matrix by Indexing",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1284",
+      "path": "problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing",
+      "first_solved_at": "2026-12-16T18:04:36.582Z",
+      "last_pushed_at": "2026-12-16T18:04:36.582Z",
       "language": "python",
       "lines": 10
     }
