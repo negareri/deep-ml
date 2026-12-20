@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:05:01.365Z",
+  "generated_at": "2026-12-20T19:32:31.525Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2536,6 +2536,45 @@
       "last_pushed_at": "2026-12-16T18:04:36.582Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1106": {
+      "kind": "problem",
+      "id": "1106",
+      "title": "Top N with LIMIT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1106",
+      "path": "problems/1106-top-n-with-limit",
+      "first_solved_at": "2026-12-20T19:29:39.082Z",
+      "last_pushed_at": "2026-12-20T19:29:39.082Z",
+      "language": "sql",
+      "lines": 6
+    },
+    "problem:1107": {
+      "kind": "problem",
+      "id": "1107",
+      "title": "Count rows per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1107",
+      "path": "problems/1107-count-rows-per-group",
+      "first_solved_at": "2026-12-20T19:31:28.151Z",
+      "last_pushed_at": "2026-12-20T19:31:28.151Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1108": {
+      "kind": "problem",
+      "id": "1108",
+      "title": "Average per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1108",
+      "path": "problems/1108-average-per-group",
+      "first_solved_at": "2026-12-20T19:32:16.052Z",
+      "last_pushed_at": "2026-12-20T19:32:16.052Z",
+      "language": "sql",
+      "lines": 4
     }
   }
 }
