@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:32:31.525Z",
+  "generated_at": "2026-12-24T13:04:43.351Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2575,6 +2575,32 @@
       "last_pushed_at": "2026-12-20T19:32:16.052Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1137": {
+      "kind": "problem",
+      "id": "1137",
+      "title": "Top-K Largest Elements in a List",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1137",
+      "path": "problems/1137-top-k-largest-elements-in-a-list",
+      "first_solved_at": "2026-12-24T12:02:35.386Z",
+      "last_pushed_at": "2026-12-24T12:02:35.386Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1141": {
+      "kind": "problem",
+      "id": "1141",
+      "title": "Count Words Appearing Exactly Once in Each of Two Lists",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1141",
+      "path": "problems/1141-count-words-appearing-exactly-once-in-each-of-two-lists",
+      "first_solved_at": "2026-12-24T12:55:31.085Z",
+      "last_pushed_at": "2026-12-24T12:55:31.085Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
