@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:14:11.736Z",
+  "generated_at": "2026-12-29T16:14:14.773Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -2611,7 +2611,7 @@
       "url": "https://www.deep-ml.com/math-problems/30",
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-12-29T15:41:45.149Z",
-      "last_pushed_at": "2026-12-29T15:41:45.149Z"
+      "last_pushed_at": "2026-12-29T16:14:14.767Z"
     },
     "math:18": {
       "kind": "math",
@@ -2622,7 +2622,7 @@
       "url": "https://www.deep-ml.com/math-problems/18",
       "path": "math/0018-descriptive-statistics",
       "first_solved_at": "2026-12-29T15:43:39.658Z",
-      "last_pushed_at": "2026-12-29T15:43:39.658Z"
+      "last_pushed_at": "2026-12-29T16:14:14.767Z"
     },
     "math:33": {
       "kind": "math",
@@ -2633,7 +2633,7 @@
       "url": "https://www.deep-ml.com/math-problems/33",
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-29T15:46:00.836Z",
-      "last_pushed_at": "2026-12-29T15:46:00.836Z"
+      "last_pushed_at": "2026-12-29T16:14:14.767Z"
     },
     "problem:1058": {
       "kind": "problem",
